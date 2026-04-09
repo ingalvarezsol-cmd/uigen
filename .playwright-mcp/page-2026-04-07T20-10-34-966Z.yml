@@ -1,0 +1,112 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - generic [ref=e57]: Create a user profile card component with an avatar, name, role, bio, and some stats like followers and posts
+            - img [ref=e60]
+          - generic [ref=e81]:
+            - img [ref=e84]
+            - generic [ref=e89]:
+              - generic [ref=e92]: Creating App.jsx
+              - separator [ref=e93]
+              - generic [ref=e96]: Creating UserProfileCard.jsx
+              - separator [ref=e97]
+              - generic [ref=e98]:
+                - paragraph [ref=e99]: "Done! Created a user profile card component with:"
+                - list [ref=e100]:
+                  - listitem [ref=e101]: Avatar image with border
+                  - listitem [ref=e102]: Name and role display
+                  - listitem [ref=e103]: Bio section
+                  - listitem [ref=e104]: Stats grid (Posts, Followers, Following)
+                  - listitem [ref=e105]: Follow and Message action buttons
+                  - listitem [ref=e106]: Gradient header background
+                  - listitem [ref=e107]: Responsive design with Tailwind styling
+        - generic [ref=e20]:
+          - textbox "Describe the React component you want to create..." [ref=e21]
+          - button [disabled] [ref=e22]:
+            - img [ref=e23]
+    - separator [ref=e26]
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - tablist [ref=e31]:
+          - tab "Preview" [ref=e32]
+          - tab "Code" [active] [selected] [ref=e33]
+        - generic [ref=e34]:
+          - button "Sign In" [ref=e35]
+          - button "Sign Up" [ref=e36]
+      - generic [ref=e108]:
+        - generic [ref=e114]:
+          - generic [ref=e115]:
+            - generic [ref=e116] [cursor=pointer]:
+              - img [ref=e117]
+              - img [ref=e119]
+              - generic [ref=e121]: components
+            - generic [ref=e124] [cursor=pointer]:
+              - img [ref=e125]
+              - generic [ref=e130]: UserProfileCard.jsx
+          - generic [ref=e132] [cursor=pointer]:
+            - img [ref=e133]
+            - generic [ref=e138]: App.jsx
+        - separator [ref=e139]
+        - code [ref=e144]:
+          - generic [ref=e145]:
+            - generic [ref=e147]:
+              - generic [ref=e150]: "1"
+              - generic [ref=e154]: "2"
+              - generic [ref=e155]:
+                - generic [ref=e156] [cursor=pointer]: 
+                - generic [ref=e157]: "3"
+              - generic [ref=e158]:
+                - generic [ref=e159] [cursor=pointer]: 
+                - generic [ref=e160]: "4"
+              - generic [ref=e161]:
+                - generic [ref=e162] [cursor=pointer]: 
+                - generic [ref=e163]: "5"
+              - generic [ref=e167]:
+                - generic [ref=e168] [cursor=pointer]: 
+                - generic [ref=e169]: "6"
+              - generic [ref=e171]: "7"
+              - generic [ref=e175]: "8"
+              - generic [ref=e177]: "9"
+              - generic [ref=e179]: "10"
+              - generic [ref=e183]: "11"
+              - generic [ref=e185]: "12"
+              - generic [ref=e187]: "13"
+              - generic [ref=e189]: "14"
+              - generic [ref=e191]: "15"
+              - generic [ref=e193]: "16"
+              - generic [ref=e195]: "17"
+              - generic [ref=e197]: "18"
+            - generic [ref=e289]:
+              - generic [ref=e291]: import UserProfileCard from '@/components/
+              - generic [ref=e293]: UserProfileCard';
+              - generic [ref=e296]: "export default function App() {"
+              - generic [ref=e298]: return (
+              - generic [ref=e300]: <div className="min-h-screen
+              - generic [ref=e302]: bg-gradient-to-br from-slate-900
+              - generic [ref=e304]: to-slate-800 flex items-center
+              - generic [ref=e306]: justify-center p-4">
+              - generic [ref=e308]: <UserProfileCard
+              - generic [ref=e310]: avatar="https://images.unsplash.com/
+              - generic [ref=e312]: photo-1472099645785-5658abf4ff4e?
+              - generic [ref=e314]: w=400&h=400&fit=crop"
+              - generic [ref=e316]: name="Alex Johnson"
+              - generic [ref=e318]: role="Product Designer"
+              - generic [ref=e320]: bio="Passionate about creating
+              - generic [ref=e322]: beautiful and intuitive user
+              - generic [ref=e324]: experiences. Coffee enthusiast ☕"
+              - generic [ref=e326]: "followers={2847}"
+              - generic [ref=e328]: "posts={156}"
+              - generic [ref=e330]: "following={342}"
+              - generic [ref=e332]: />
+              - generic [ref=e334]: </div>
+              - generic [ref=e336]: );
+              - generic [ref=e338]: "}"
+            - textbox "Editor content" [ref=e341]
+  - alert [ref=e47]
+  - generic [ref=e342]:
+    - alert
+    - alert
